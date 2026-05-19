@@ -1,16 +1,14 @@
-## Hi there 👋
+## About Me
+  An analyst with over 30 years in the Aerospace and Defense Industry. Experience in Sales, Pricing, Manufacturing, Engineering, Customer Support, Repair and Overhaul, and the challenging world of supply-chain! I have now also really absorbed the open-source community-driven world which has inspired me to start non-work/propriety space to help contribute and learn
 
-<!--
-**josephyadush-ui/josephyadush-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Skills
+  - Leadership Communication and Presentation
+  - Digitization Project Management
+  - ETL/ELT
+  - Data Visualization
+  - Ad-Hoc query/analysis
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Hobbies
+  - Guitar (Loud, vaccuum-tube amplifiers for support!)
+  - Fiction Reading (Favoritte authors: Stephen King, Tom Clancy, Clive Cussler,  Dan Brown)
+  - Grill year-round!
